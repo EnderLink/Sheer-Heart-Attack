@@ -1,2 +1,2 @@
 # Sheer-Heart-Attack
-Creating a prototype and fully functional version of the Jojo's Bizarre Adventure ability (from the one and only Yoshikage Kira) known as "Sheer Heart Attack," no bomb mechanism of course.
+Creating a prototype and fully functional version of the Jojo's Bizarre Adventure ability (from the one and only Yoshikage Kira) known as "Sheer Heart Attack," no bomb mechanism of course. It's really cool idea I came up, and with it I want to learn applied devices, coding software that involves hands-on technology, and just creating a practice, fun, and nerdy robot while gaining valuable skills.
